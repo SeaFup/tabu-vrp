@@ -1,0 +1,228 @@
+[
+    {
+        "depot": [
+            0.82,
+            0.76
+        ],
+        "capacity": 100,
+        "customers": [
+            {
+                "position": [
+                    0.96,
+                    0.44
+                ],
+                "demand": 19
+            },
+            {
+                "position": [
+                    0.5,
+                    0.05
+                ],
+                "demand": 21
+            },
+            {
+                "position": [
+                    0.49,
+                    0.08
+                ],
+                "demand": 6
+            },
+            {
+                "position": [
+                    0.13,
+                    0.07
+                ],
+                "demand": 19
+            },
+            {
+                "position": [
+                    0.29,
+                    0.89
+                ],
+                "demand": 7
+            },
+            {
+                "position": [
+                    0.58,
+                    0.3
+                ],
+                "demand": 12
+            },
+            {
+                "position": [
+                    0.84,
+                    0.39
+                ],
+                "demand": 16
+            },
+            {
+                "position": [
+                    0.14,
+                    0.24
+                ],
+                "demand": 6
+            },
+            {
+                "position": [
+                    0.02,
+                    0.39
+                ],
+                "demand": 16
+            },
+            {
+                "position": [
+                    0.03,
+                    0.82
+                ],
+                "demand": 8
+            },
+            {
+                "position": [
+                    0.05,
+                    0.1
+                ],
+                "demand": 14
+            },
+            {
+                "position": [
+                    0.98,
+                    0.52
+                ],
+                "demand": 21
+            },
+            {
+                "position": [
+                    0.84,
+                    0.25
+                ],
+                "demand": 16
+            },
+            {
+                "position": [
+                    0.61,
+                    0.59
+                ],
+                "demand": 3
+            },
+            {
+                "position": [
+                    0.01,
+                    0.65
+                ],
+                "demand": 22
+            },
+            {
+                "position": [
+                    0.88,
+                    0.51
+                ],
+                "demand": 18
+            },
+            {
+                "position": [
+                    0.91,
+                    0.02
+                ],
+                "demand": 19
+            },
+            {
+                "position": [
+                    0.19,
+                    0.32
+                ],
+                "demand": 1
+            },
+            {
+                "position": [
+                    0.93,
+                    0.03
+                ],
+                "demand": 24
+            },
+            {
+                "position": [
+                    0.5,
+                    0.93
+                ],
+                "demand": 8
+            },
+            {
+                "position": [
+                    0.98,
+                    0.14
+                ],
+                "demand": 12
+            },
+            {
+                "position": [
+                    0.05,
+                    0.42
+                ],
+                "demand": 4
+            },
+            {
+                "position": [
+                    0.42,
+                    0.09
+                ],
+                "demand": 8
+            },
+            {
+                "position": [
+                    0.61,
+                    0.62
+                ],
+                "demand": 24
+            },
+            {
+                "position": [
+                    0.09,
+                    0.97
+                ],
+                "demand": 24
+            },
+            {
+                "position": [
+                    0.8,
+                    0.55
+                ],
+                "demand": 2
+            },
+            {
+                "position": [
+                    0.57,
+                    0.69
+                ],
+                "demand": 20
+            },
+            {
+                "position": [
+                    0.23,
+                    0.15
+                ],
+                "demand": 15
+            },
+            {
+                "position": [
+                    0.2,
+                    0.7
+                ],
+                "demand": 2
+            },
+            {
+                "position": [
+                    0.85,
+                    0.6
+                ],
+                "demand": 14
+            },
+            {
+                "position": [
+                    0.98,
+                    0.05
+                ],
+                "demand": 9
+            }
+        ]
+    }
+]

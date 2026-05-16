@@ -1,0 +1,487 @@
+[
+    {
+        "depot": [
+            0.59,
+            0.44
+        ],
+        "capacity": 100,
+        "customers": [
+            {
+                "position": [
+                    0.09,
+                    0.23
+                ],
+                "demand": 2
+            },
+            {
+                "position": [
+                    0.84,
+                    0.68
+                ],
+                "demand": 1
+            },
+            {
+                "position": [
+                    0.36,
+                    0.93
+                ],
+                "demand": 6
+            },
+            {
+                "position": [
+                    0.87,
+                    0.09
+                ],
+                "demand": 9
+            },
+            {
+                "position": [
+                    0.34,
+                    0.16
+                ],
+                "demand": 16
+            },
+            {
+                "position": [
+                    0.4,
+                    0.98
+                ],
+                "demand": 5
+            },
+            {
+                "position": [
+                    0.72,
+                    0.43
+                ],
+                "demand": 3
+            },
+            {
+                "position": [
+                    0.0,
+                    0.6
+                ],
+                "demand": 9
+            },
+            {
+                "position": [
+                    0.64,
+                    0.9
+                ],
+                "demand": 12
+            },
+            {
+                "position": [
+                    0.11,
+                    0.08
+                ],
+                "demand": 1
+            },
+            {
+                "position": [
+                    0.46,
+                    0.07
+                ],
+                "demand": 1
+            },
+            {
+                "position": [
+                    0.33,
+                    0.54
+                ],
+                "demand": 18
+            },
+            {
+                "position": [
+                    0.23,
+                    0.84
+                ],
+                "demand": 10
+            },
+            {
+                "position": [
+                    0.67,
+                    0.18
+                ],
+                "demand": 5
+            },
+            {
+                "position": [
+                    0.34,
+                    0.93
+                ],
+                "demand": 5
+            },
+            {
+                "position": [
+                    0.19,
+                    0.25
+                ],
+                "demand": 9
+            },
+            {
+                "position": [
+                    0.14,
+                    0.09
+                ],
+                "demand": 16
+            },
+            {
+                "position": [
+                    0.7,
+                    0.64
+                ],
+                "demand": 12
+            },
+            {
+                "position": [
+                    0.58,
+                    0.5
+                ],
+                "demand": 6
+            },
+            {
+                "position": [
+                    0.05,
+                    0.78
+                ],
+                "demand": 6
+            },
+            {
+                "position": [
+                    0.95,
+                    0.39
+                ],
+                "demand": 20
+            },
+            {
+                "position": [
+                    0.38,
+                    0.54
+                ],
+                "demand": 23
+            },
+            {
+                "position": [
+                    0.5,
+                    0.73
+                ],
+                "demand": 39
+            },
+            {
+                "position": [
+                    0.48,
+                    0.46
+                ],
+                "demand": 17
+            },
+            {
+                "position": [
+                    0.64,
+                    0.04
+                ],
+                "demand": 8
+            },
+            {
+                "position": [
+                    0.39,
+                    0.28
+                ],
+                "demand": 2
+            },
+            {
+                "position": [
+                    0.79,
+                    0.3
+                ],
+                "demand": 13
+            },
+            {
+                "position": [
+                    0.61,
+                    0.36
+                ],
+                "demand": 17
+            },
+            {
+                "position": [
+                    0.28,
+                    0.5
+                ],
+                "demand": 3
+            },
+            {
+                "position": [
+                    0.51,
+                    0.91
+                ],
+                "demand": 2
+            },
+            {
+                "position": [
+                    0.68,
+                    0.59
+                ],
+                "demand": 7
+            },
+            {
+                "position": [
+                    0.14,
+                    0.09
+                ],
+                "demand": 23
+            },
+            {
+                "position": [
+                    0.94,
+                    0.87
+                ],
+                "demand": 10
+            },
+            {
+                "position": [
+                    0.68,
+                    0.29
+                ],
+                "demand": 7
+            },
+            {
+                "position": [
+                    0.12,
+                    0.91
+                ],
+                "demand": 12
+            },
+            {
+                "position": [
+                    0.02,
+                    0.22
+                ],
+                "demand": 20
+            },
+            {
+                "position": [
+                    0.25,
+                    0.16
+                ],
+                "demand": 13
+            },
+            {
+                "position": [
+                    0.11,
+                    0.57
+                ],
+                "demand": 21
+            },
+            {
+                "position": [
+                    0.03,
+                    0.51
+                ],
+                "demand": 25
+            },
+            {
+                "position": [
+                    0.13,
+                    0.52
+                ],
+                "demand": 5
+            },
+            {
+                "position": [
+                    0.09,
+                    0.76
+                ],
+                "demand": 4
+            },
+            {
+                "position": [
+                    0.58,
+                    0.18
+                ],
+                "demand": 13
+            },
+            {
+                "position": [
+                    0.4,
+                    0.39
+                ],
+                "demand": 12
+            },
+            {
+                "position": [
+                    0.32,
+                    0.89
+                ],
+                "demand": 23
+            },
+            {
+                "position": [
+                    0.09,
+                    0.92
+                ],
+                "demand": 19
+            },
+            {
+                "position": [
+                    0.36,
+                    0.14
+                ],
+                "demand": 10
+            },
+            {
+                "position": [
+                    0.82,
+                    0.13
+                ],
+                "demand": 7
+            },
+            {
+                "position": [
+                    0.1,
+                    0.25
+                ],
+                "demand": 15
+            },
+            {
+                "position": [
+                    0.96,
+                    0.97
+                ],
+                "demand": 5
+            },
+            {
+                "position": [
+                    0.2,
+                    0.21
+                ],
+                "demand": 15
+            },
+            {
+                "position": [
+                    0.4,
+                    0.91
+                ],
+                "demand": 13
+            },
+            {
+                "position": [
+                    0.33,
+                    0.31
+                ],
+                "demand": 30
+            },
+            {
+                "position": [
+                    0.72,
+                    0.74
+                ],
+                "demand": 15
+            },
+            {
+                "position": [
+                    0.41,
+                    0.24
+                ],
+                "demand": 7
+            },
+            {
+                "position": [
+                    0.9,
+                    0.2
+                ],
+                "demand": 9
+            },
+            {
+                "position": [
+                    0.04,
+                    0.44
+                ],
+                "demand": 23
+            },
+            {
+                "position": [
+                    0.54,
+                    0.22
+                ],
+                "demand": 8
+            },
+            {
+                "position": [
+                    0.43,
+                    0.59
+                ],
+                "demand": 5
+            },
+            {
+                "position": [
+                    0.03,
+                    0.7
+                ],
+                "demand": 8
+            },
+            {
+                "position": [
+                    0.94,
+                    0.16
+                ],
+                "demand": 25
+            },
+            {
+                "position": [
+                    0.94,
+                    0.54
+                ],
+                "demand": 12
+            },
+            {
+                "position": [
+                    0.14,
+                    0.4
+                ],
+                "demand": 25
+            },
+            {
+                "position": [
+                    0.37,
+                    0.0
+                ],
+                "demand": 24
+            },
+            {
+                "position": [
+                    0.88,
+                    0.55
+                ],
+                "demand": 8
+            },
+            {
+                "position": [
+                    0.8,
+                    0.25
+                ],
+                "demand": 22
+            },
+            {
+                "position": [
+                    0.37,
+                    0.64
+                ],
+                "demand": 7
+            },
+            {
+                "position": [
+                    0.87,
+                    0.47
+                ],
+                "demand": 24
+            },
+            {
+                "position": [
+                    0.18,
+                    0.68
+                ],
+                "demand": 18
+            }
+        ]
+    }
+]

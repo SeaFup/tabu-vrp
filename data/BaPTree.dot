@@ -1,0 +1,14 @@
+##Command to get a nice layout: dot -Tpdf thisfile > thisfile.pdf
+
+digraph master_0_BaP_Tree {
+edge[fontname = "Courier", fontsize = 10];
+n1 [label="N_1 (21.52s) \n[11.64,1000000.00]"];
+n2 [label="N_2 (1m0s) \n[11.68,1000000.00]"];
+n1 -> n2 [ label = " EDGE[37,50] >= 1  " ];
+n3 [label="N_3 (1m13s) \n[11.66,1000000.00]"];
+n1 -> n3 [ label = " EDGE[37,50] <= 0  " ];
+n4 [label="N_4 (2m2s) \nBOUND [11.66]"];
+n3 -> n4 [ label = " EDGE[44,66] >= 1  " ];
+n5 [label="N_5 (2m5s) \nBOUND [11.66]"];
+n3 -> n5 [ label = " EDGE[44,66] <= 0  " ];
+}

@@ -1,0 +1,16 @@
+.idea/
+__pycache__/
+*.pyc
+
+outputs/
+results/
+results_tabu/
+tabu_pure_solve/results/
+
+pictures/
+py_pictures/
+node_graph/
+
+*.pt
+*.pth
+*.ckpt
